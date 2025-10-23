@@ -1,0 +1,14 @@
+{
+  "example": {
+    "name": "Muhammad Syahid",
+    "age": 25,
+    "skills": ["Python", "Data Analysis", "AI"],
+    "active": true
+  },
+  "explanation": {
+    "object": "{} represents a JSON object",
+    "key_value_pair": "\"name\": \"Muhammad Syahid\" is a key-value pair",
+    "array": "[] represents a JSON array (list)",
+    "boolean": "true or false represents a boolean value"
+  }
+}
